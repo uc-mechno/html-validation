@@ -1,0 +1,16 @@
+{
+  "name": "html-validation",
+  "version": "1.0.0",
+  "description": "指定した URL リストに対して HTML バリデーションを行うコマンドラインツール",
+  "scripts": {
+    "start": "node html-validate-urls.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "html-validate": "^10.9.0"
+  }
+}
